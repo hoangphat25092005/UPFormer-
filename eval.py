@@ -7,6 +7,9 @@ from torchvision import transforms as T
 from PIL import Image
 from transformers import AutoModel
 from huggingface_hub import snapshot_download
+import json
+from pathlib import Path
+from tqdm import tqdm
 
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 
@@ -48,12 +51,23 @@ def predict(model, img_path, device):
 
     return pred
 
+def get_all_images(folder_path, extensions=(".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".gif")):
+      """Recursively get all image file paths in a folder and subfolders."""
+    image_paths = []
+    for root, _, files in os.walk(folder_path):
+        for file in files:
+            if file.lower().endswith(extensions):
+                image_paths.append(os.path.join(root, file))
+    return image_paths
 
 if __name__ == "__main__":
     
     model_load_path = "./model"   # model dir path
-    images_path = "./test_image"      # input image path
-    out_Path = "./output"     # output path
+    img_paths = "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/" #"./test_image"      # input image path
+    folder = "/mnt/mmlab2024nas/danh/human-perception-place-pulse/test_image/svi_mapilary/"
+    img_paths = get_all_images(folder)
+    out_path = "./output/svi_mapilary/predictions_svi_mapilary_v2.json"     # output path
+    
     
     # download model
     print("Downloading models ...")
@@ -62,9 +76,12 @@ if __name__ == "__main__":
 
     device = torch.device('cuda:0' if torch.cuda.is_available() else 'cpu')
     print("using device:{} ".format(device))
+    
+    results = []
+    
     for p in perception:
         # load model
-        model_path = model_load_path + "/" + model_dict[p]
+        model_path = os.path.join(model_load_path, model_dict[p])
         model = torch.load(model_path, map_location=torch.device(device))
         if torch.cuda.device_count() > 1:
             model = nn.DataParallel(model)
@@ -72,22 +89,38 @@ if __name__ == "__main__":
         print("######### {}  #########".format(p))
         model.eval()
         
-        # Check if the directory exists, if not, create it
-        if not os.path.exists(out_Path):
-            os.makedirs(out_Path)
-    
-        # inferring img
-        out_csvPath = out_Path + "/" + str(p) + ".csv"
-        df = pd.DataFrame(columns=['img_path', str(p)+"_score"])
-        df.to_csv(out_csvPath, index=False)
-        data_arr = []
-
-        for img in os.listdir(images_path):
-            img_path = images_path + "/" + img
-            print("current image: ", img_path)
+        # Iterate through images
+        for img_path in tqdm(img_paths):
+            # img_path = os.path.join(images_path, img)
+              
+            # Find or initialize the image's prediction entry
+            prediction_entry = next(
+                (entry for entry in results if entry["image_path"] == img_path), None
+            )
+            if prediction_entry is None:
+                prediction_entry = {
+                    "image_path": img_path,
+                    "predictions": {}
+                }
+                results.append(prediction_entry)
+  
+            # Predict score for current perception type
             score = predict(model, img_path, device)
-            data_arr = [img, score]
-            df = pd.DataFrame(data_arr).T
-            df.to_csv(out_csvPath, mode='a', header=False,
-                      index=False)  # save scores into csv
-        print("{} prediction done!".format(p))
+            prediction_entry["predictions"][p] = score
+            # print(img_path.split("/")[-1], score)
+
+    # Compute the highest score for each image
+    for entry in results:
+        predictions = entry["predictions"]
+        highest_type, highest_score = max(predictions.items(), key=lambda x: x[1])
+        entry["highest_score"] = {
+            "type": highest_type,
+            "score": highest_score
+        }
+        
+    # Save results to JSON
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w") as f:
+        json.dump(results, f, indent=4)
+  
+    print(f"Predictions saved to '{out_path}'")

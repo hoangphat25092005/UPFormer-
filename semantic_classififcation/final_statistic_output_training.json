@@ -1,0 +1,612 @@
+[
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_001.jpg",
+        "predictions": {
+            "safety": 6.22,
+            "lively": 9.59,
+            "wealthy": 3.71,
+            "beautiful": 3.63,
+            "boring": 3.35,
+            "depressing": 6.28
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 9.59
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_004.jpg",
+        "predictions": {
+            "safety": 2.71,
+            "lively": 9.39,
+            "wealthy": 3.23,
+            "beautiful": 6.74,
+            "boring": 1.93,
+            "depressing": 4.14
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 9.39
+        },
+        "semantic_statistic": {
+            "0": 433122,
+            "1": 18170,
+            "2": 1493634,
+            "3": 168,
+            "4": 12,
+            "5": 769,
+            "7": 2067,
+            "8": 537047,
+            "10": 273729,
+            "11": 25015,
+            "12": 2813,
+            "13": 271579,
+            "14": 43,
+            "17": 30390,
+            "18": 57170
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_003.jpg",
+        "predictions": {
+            "safety": 7.06,
+            "lively": 8.84,
+            "wealthy": 5.81,
+            "beautiful": 7.57,
+            "boring": 2.94,
+            "depressing": 6.97
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 8.84
+        },
+        "semantic_statistic": {
+            "0": 875689,
+            "1": 31990,
+            "2": 45035,
+            "3": 26908,
+            "4": 38278,
+            "5": 14179,
+            "7": 5945,
+            "8": 1016401,
+            "9": 16077,
+            "10": 870697,
+            "11": 6772,
+            "12": 3697,
+            "13": 4113,
+            "14": 154185,
+            "17": 32163,
+            "18": 3599
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_002.jpg",
+        "predictions": {
+            "safety": 6.63,
+            "lively": 5.21,
+            "wealthy": 7.78,
+            "beautiful": 5.09,
+            "boring": 4.88,
+            "depressing": 3.32
+        },
+        "highest_score": {
+            "type": "wealthy",
+            "score": 7.78
+        },
+        "semantic_statistic": {
+            "0": 439745,
+            "1": 162141,
+            "2": 110895,
+            "3": 9936,
+            "4": 11641,
+            "5": 42848,
+            "7": 5385,
+            "8": 1149765,
+            "9": 26712,
+            "10": 987606,
+            "11": 12568,
+            "12": 90707,
+            "13": 6150,
+            "15": 7191,
+            "17": 79620,
+            "18": 2818
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_005.jpg",
+        "predictions": {
+            "safety": 5.46,
+            "lively": 7.5,
+            "wealthy": 4.84,
+            "beautiful": 7.93,
+            "boring": 1.77,
+            "depressing": 3.81
+        },
+        "highest_score": {
+            "type": "beautiful",
+            "score": 7.93
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_006.jpg",
+        "predictions": {
+            "safety": 2.06,
+            "lively": 8.35,
+            "wealthy": 3.31,
+            "beautiful": 1.65,
+            "boring": 5.65,
+            "depressing": 1.91
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 8.35
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_014.jpg",
+        "predictions": {
+            "safety": 5.69,
+            "lively": 5.13,
+            "wealthy": 5.69,
+            "beautiful": 5.17,
+            "boring": 3.33,
+            "depressing": 3.08
+        },
+        "highest_score": {
+            "type": "safety",
+            "score": 5.69
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_007.jpg",
+        "predictions": {
+            "safety": 8.15,
+            "lively": 8.31,
+            "wealthy": 2.05,
+            "beautiful": 7.65,
+            "boring": 5.28,
+            "depressing": 2.23
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 8.31
+        },
+        "semantic_statistic": {}
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_008.jpg",
+        "predictions": {
+            "safety": 0.95,
+            "lively": 7.39,
+            "wealthy": 6.23,
+            "beautiful": 6.12,
+            "boring": 3.94,
+            "depressing": 7.28
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 7.39
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_009.jpg",
+        "predictions": {
+            "safety": 1.57,
+            "lively": 2.26,
+            "wealthy": 3.11,
+            "beautiful": 0.85,
+            "boring": 2.55,
+            "depressing": 3.28
+        },
+        "highest_score": {
+            "type": "depressing",
+            "score": 3.28
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_010.jpg",
+        "predictions": {
+            "safety": 1.83,
+            "lively": 2.25,
+            "wealthy": 5.89,
+            "beautiful": 1.26,
+            "boring": 4.22,
+            "depressing": 8.58
+        },
+        "highest_score": {
+            "type": "depressing",
+            "score": 8.58
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_011.jpg",
+        "predictions": {
+            "safety": 2.71,
+            "lively": 4.95,
+            "wealthy": 4.51,
+            "beautiful": 5.59,
+            "boring": 2.29,
+            "depressing": 3.3
+        },
+        "highest_score": {
+            "type": "beautiful",
+            "score": 5.59
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_012.jpg",
+        "predictions": {
+            "safety": 6.69,
+            "lively": 8.58,
+            "wealthy": 2.7,
+            "beautiful": 5.81,
+            "boring": 2.64,
+            "depressing": 5.09
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 8.58
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_013.jpg",
+        "predictions": {
+            "safety": 5.35,
+            "lively": 4.77,
+            "wealthy": 7.33,
+            "beautiful": 5.21,
+            "boring": 4.8,
+            "depressing": 7.41
+        },
+        "highest_score": {
+            "type": "depressing",
+            "score": 7.41
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_015.jpg",
+        "predictions": {
+            "safety": 4.44,
+            "lively": 9.07,
+            "wealthy": 7.82,
+            "beautiful": 1.08,
+            "boring": 3.44,
+            "depressing": 5.18
+        },
+        "highest_score": {
+            "type": "lively",
+            "score": 9.07
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_016.jpg",
+        "predictions": {
+            "safety": 4.2,
+            "lively": 3.98,
+            "wealthy": 2.0,
+            "beautiful": 5.25,
+            "boring": 4.49,
+            "depressing": 7.12
+        },
+        "highest_score": {
+            "type": "depressing",
+            "score": 7.12
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_017.jpg",
+        "predictions": {
+            "safety": 1.75,
+            "lively": 7.19,
+            "wealthy": 3.64,
+            "beautiful": 1.9,
+            "boring": 5.81,
+            "depressing": 8.37
+        },
+        "highest_score": {
+            "type": "depressing",
+            "score": 8.37
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_018.jpg",
+        "predictions": {
+            "safety": 3.08,
+            "lively": 7.31,
+            "wealthy": 7.87,
+            "beautiful": 1.25,
+            "boring": 2.81,
+            "depressing": 4.99
+        },
+        "highest_score": {
+            "type": "wealthy",
+            "score": 7.87
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_019.jpg",
+        "predictions": {
+            "safety": 0.46,
+            "lively": 0.5,
+            "wealthy": 1.53,
+            "beautiful": 3.94,
+            "boring": 5.19,
+            "depressing": 4.74
+        },
+        "highest_score": {
+            "type": "boring",
+            "score": 5.19
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    },
+    {
+        "image_path": "/mnt/mmlab2024nas/danh/place-pulse-dataset/samples/image_020.jpg",
+        "predictions": {
+            "safety": 0.52,
+            "lively": 2.27,
+            "wealthy": 3.03,
+            "beautiful": 3.63,
+            "boring": 8.8,
+            "depressing": 7.13
+        },
+        "highest_score": {
+            "type": "boring",
+            "score": 8.8
+        },
+        "semantic_statistic": {
+            "0": 397349,
+            "1": 169003,
+            "2": 1454111,
+            "5": 44113,
+            "7": 6525,
+            "8": 467481,
+            "9": 278,
+            "10": 196407,
+            "11": 15427,
+            "12": 41908,
+            "13": 68044,
+            "15": 193481,
+            "17": 90637,
+            "18": 964
+        }
+    }
+]
