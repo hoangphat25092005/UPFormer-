@@ -2,3 +2,7 @@
 __pycache__/
 model/
 output/
+model_trained/
+test_image/svi_mapilary/
+semantic_classififcation/model.pth
+seg_in_urban.ipynb
